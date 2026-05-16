@@ -1,0 +1,15 @@
+# PlatformIO build cache (very large, never commit)
+.pio/
+.pioenvs/
+.piolibdeps/
+
+# VS Code workspace files (project-local, may contain machine paths)
+.vscode/
+
+# Claude Code workspace settings
+.claude/
+
+# Windows / macOS / editor cruft
+Thumbs.db
+.DS_Store
+*.swp
